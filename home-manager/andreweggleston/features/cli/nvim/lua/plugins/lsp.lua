@@ -89,6 +89,12 @@ return { -- LSP keymaps
         clangd = {},
         nixd = {},
         zls = {},
+        ocamllsp = {
+          enabled = vim.fn.executable("ocamllsp") == 1,
+          settings = {
+            merlinDiagnostics = { enable = true },
+          },
+        },
         lua_ls = {
           -- mason = false, -- set to false if you don't want this server to be installed with mason
           -- Use this to add any additional keymaps
