@@ -20,5 +20,6 @@
     pkgs.parsec-bin
     pkgs.prismlauncher
     pkgs.temurin-bin
+    pkgs.local-pkgs.dsh
   ];
 }

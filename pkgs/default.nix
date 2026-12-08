@@ -8,4 +8,5 @@
     inherit wrapWine;
   };
   speakersafetyd = pkgs.callPackage ./speakersafetyd.nix {};
+  dsh = pkgs.callPackage ./dsh {};
 }
